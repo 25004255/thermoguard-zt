@@ -1,0 +1,11 @@
+# Work plan
+- [x] Verify origin, compare remote heads and inspect source materials.
+- [ ] Reproduce reference CSVs and test deterministic replay.
+- [ ] Validate telemetry, independent plants, bounds and manual recovery.
+- [ ] Bind four chargers to FastAPI, persist transitions, test lifecycle.
+- [ ] Compare A/B/C on paired inputs, quantify failures, test sensitivity.
+- [ ] Verify EN and VI layouts, navigation, demo and exports.
+- [ ] Run Windows setup, tests, lint and browser checks.
+- [ ] Prepare student guides, research protocol, video and submission drafts.
+- [ ] Push verified branch, open PR to develop and check CI.
+- [ ] Review main integration under repository rules. Confirm final remote heads.
