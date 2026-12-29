@@ -15,3 +15,8 @@ After 0037b68, / defaults to the light community map. /index.html retains the te
 
 ## Windows and browser verification
 After b0c96da, Windows test.bat passed 58 pytest and 6 original unit tests. Ruff passed. One dependency deprecation warning. benchmark.bat regenerated the same scientific results. Chrome passed both the ASGI and live HTTP walkthroughs, including 24 layout checks on port 8014 for the live pass. Updated screenshots, manifest and 33 learning chapters. Remaining work includes public delivery and human review.
+
+## Final local review
+Feature branch feature/international-4, documentation baseline bcfef98. Added locking around experiment startup, two API regressions, bilingual READMEs and drafts under docs and submission. 60 pytest cases and 6 original lab tests passed, plus Ruff and Chrome over live Uvicorn. See FINAL_AUDIT.md. One dependency deprecation warning. No claim of field validation or human review.
+
+GitHub CLI is unauthenticated. Origin main and develop still resolve to fb1626672c01bb473993c686d156592480dc6284, no remote feature branch, zero workflow runs at inspection. No remote writes. Next authenticate with GitHub CLI, verify viewer permissions and heads, push the feature branch, open a PR into develop and inspect CI. Integrate main only through allowed review. Student team must verify dates and authorship, test usability, record its demo and submit.

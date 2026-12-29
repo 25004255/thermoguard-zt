@@ -68,3 +68,43 @@ def test_research(client):
     data = client.post("/api/experiments/replay", json={"seed": 1000}).json()
     assert len(data["history"]) == 900 and data["seed"] == 1000
     assert client.get("/api/research/rows").json()[0]["policy"] == "A"
+
+
+def test_guided_community(client):
+    assert "community.js" in client.get("/").text
+    assert "app.js" in client.get("/index.html").text
+    demo = client.post("/api/guided").json()
+    client.post("/api/pause")
+    first = demo["history"][-1]["points"]
+    assert first["EV-04"]["C"]["current_a"] == 0
+    assert first["EV-03"]["C"]["current_a"] > 0
+    assert demo["demo"] and demo["seed"] == 42
+    for _ in range(70):
+        main.lab.advance()
+    rows = [f["policies"]["C"] for f in main.lab.history]
+    alarm = next(r for r in rows if r["state"] == "ISOLATED")
+    assert alarm["reason"] == "SENSOR_SUSPECT"
+    assert rows[alarm["tick"]]["current_a"] == 0
+    assert rows[-1]["recovery_ready"]
+
+
+def test_background_lock(client, monkeypatch):
+    import asyncio
+    from types import SimpleNamespace
+
+    job = SimpleNamespace(returncode=None)
+
+    async def simulated_launch(*args, **kwargs):
+        await asyncio.sleep(0.03)
+        return job
+
+    monkeypatch.setattr(main.asyncio, "create_subprocess_exec", simulated_launch)
+    try:
+        with ThreadPoolExecutor(2) as pool:
+            codes = list(
+                pool.map(lambda _: client.post("/api/benchmark/run").status_code, range(2))
+            )
+        assert sorted(codes) == [202, 409]
+        assert client.get("/api/health").status_code == 200
+    finally:
+        job.returncode = 0

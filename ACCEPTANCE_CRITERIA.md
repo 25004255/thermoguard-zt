@@ -1,0 +1,59 @@
+# Acceptance checks
+
+- Project environment established.
+- Provided source documents inspected.
+- Existing repository inspected.
+- Unified technical specification created.
+- Shared Pydantic models implemented.
+- Four virtual charging points operate.
+- Independent two-node thermal plant implemented.
+- Single-node estimator implemented.
+- Thermal uncertainty envelope implemented.
+- Mathematical assumptions documented.
+- Numerical stability checked.
+- Telemetry authentication implemented.
+- Missing-data handling implemented.
+- Signed residual detection implemented.
+- Independent controller states implemented.
+- Manual recovery latch implemented.
+- Eight scenarios operate.
+- Three comparison policies implemented.
+- Ground truth remains independent.
+- Reproducible experiment replay works.
+- Failure Case Explorer works.
+- Scientific experiment suite executed.
+- Genuine experimental outputs generated.
+- Statistical reporting verified.
+- Sensitivity analysis completed.
+- Ablation study completed.
+- Backend API works.
+- SQLite event history works.
+- Monitoring dashboard works.
+- All essential navigation works.
+- All visible controls have real functionality.
+- Run Demo works.
+- Decision inspector works.
+- English is the default language.
+- Vietnamese localization is complete.
+- Language switching preserves simulation state.
+- Offline application assets available.
+- Automated tests executed.
+- Relevant legitimate test failures resolved.
+- Visual review performed where available.
+- Real screenshots captured where available.
+- Windows installation scripts created.
+- Windows compatibility tested where available.
+- English README complete.
+- Vietnamese README complete.
+- Technical documentation complete.
+- Vietnamese educational package complete.
+- 100 defense questions prepared.
+- Submission package prepared.
+- AI disclosure prepared.
+- Scientific limitations disclosed.
+- Git commits created.
+- GitHub push verified where authorized.
+- CI status verified where available.
+- Final engineering audit completed.
+
+Community View must open without login, show a real simulated alert and support manual verification in both languages. See FINAL_AUDIT.md.

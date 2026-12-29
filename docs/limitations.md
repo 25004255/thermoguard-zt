@@ -1,0 +1,3 @@
+# Scientific limits
+
+All resistance, cooling, thermal capacities, event frequencies and sensor assumptions are synthetic. No calibrated field thresholds, trials with people, fire prevention evidence or certified protection. Valid authentication cannot establish sensor accuracy. A plausible reading concealed heating in every blind-spot trial. Stress parameters differ from core parameters. Development comparisons are exploratory. A new independently frozen evaluation is needed after tuning. The four-bay shared local demo models a single operator. There is no background notification service, actual reservation, remote account management or hardware control.

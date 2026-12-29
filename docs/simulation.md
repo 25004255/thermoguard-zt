@@ -1,0 +1,3 @@
+# Session timeline
+
+A fresh server precomputes 100 normal ticks for the opening chart. Reset creates a paused session at tick 1. Guided Demo advances a seed-42 hidden-overheating session through tick 301 and plays at 2×. The first 300 ticks have zero EV-03 demand. The fault and charging start together. Engineering Run Demo plays from tick 1 at 10×. EV-01 and EV-02 use independent normal schedules. EV-04 is reserved as a spare. The eight scenarios are normal, load change, ventilation change, overheating, stuck sensor, hidden overheating, missing sensor and blind spot. The chart clock stops at 900. Reset to run again.

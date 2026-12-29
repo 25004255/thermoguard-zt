@@ -112,9 +112,10 @@ class Lab:
 
 @asynccontextmanager
 async def lifespan(app):
-    global lab, job
+    global lab, job, launch_lock
     lab = Lab(os.environ.get("TG_DB", str(ROOT / "audit.sqlite3")))
     job = None
+    launch_lock = asyncio.Lock()
     task = asyncio.create_task(lab.clock())
     try:
         yield
@@ -279,11 +280,12 @@ async def benchmark():
 @app.post("/api/benchmark/run", status_code=202)
 async def launch():
     global job
-    if job and job.returncode is None:
-        raise HTTPException(409, "BUSY")
-    job = await asyncio.create_subprocess_exec(
-        sys.executable, "-m", "benchmarks.monte_carlo", cwd=ROOT
-    )
+    async with launch_lock:
+        if job and job.returncode is None:
+            raise HTTPException(409, "BUSY")
+        job = await asyncio.create_subprocess_exec(
+            sys.executable, "-m", "benchmarks.monte_carlo", cwd=ROOT
+        )
     return await benchmark()
 
 

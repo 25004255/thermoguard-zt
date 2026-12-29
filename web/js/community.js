@@ -66,10 +66,10 @@ function render(){
  const cause=incident?.decision_snapshot?.reason; const detail=cause==='SENSOR_SUSPECT'?l('Sensor cooler than expected. ','Cảm biến báo thấp hơn dự kiến. '):cause?t(cause)+'. ':'';
  if(!$('story').querySelector('span'))$('story').innerHTML='<span id="storyText"></span>'; put('storyText',incident?incident.charger_id+' · '+status(incident)+' — '+(incident.state==='WARNING'?l('Checking an unusual reading.','Đang kiểm tra số đo bất thường.'):detail+l('Notify the attendant.','Báo cho người trực.')):state.demo&&frame.tick<=300?l('A student parks at EV-03 before class. Charging will begin shortly.','Một sinh viên đỗ xe tại EV-03 trước giờ học. Xe sắp bắt đầu sạc.'):state.demo&&state.events.some(e=>e.reason==='MANUAL_VERIFIED'&&e.policy==='C')?l('The attendant verified maintenance. Follow the new readings.','Người trực đã xác minh. Theo dõi số đo tiếp theo.'):l('A student plugs in at EV-03 and heads to class. Watch what happens to the sensor reading.','Một sinh viên cắm sạc tại EV-03 rồi đi học. Hãy theo dõi nhiệt độ cảm biến.'));
  if(!incident)$('story').querySelector('button')?.remove();
- if(incident&&!$('story').querySelector('button')){
-   const link=document.createElement('button');link.textContent=l('View spot ↓','Xem vị trí ↓');
+ if(incident){
+   const link=$('story').querySelector('button')||document.createElement('button');link.textContent=l('View spot ↓','Xem vị trí ↓');
    link.onclick=()=>{select(incident.charger_id);document.querySelector('.info').scrollIntoView({block:'center'})};
-   $('story').append(link);
+   if(!link.isConnected)$('story').append(link);
  }
  const events=state.events.filter(e=>e.policy==='C').slice(-5).reverse();
  $('events').innerHTML=events.map(e=>'<div>'+clock(e.tick)+' · <b>'+e.charger_id+'</b> · '+t(e.state)+' — '+t(e.reason)+'</div>').join('')||l('No changes to report in this session.','Phiên này chưa có thay đổi trạng thái.');
@@ -102,6 +102,3 @@ function openDialog(repair){
 }
 $('contact').onclick=()=>state&&openDialog(false);$('repair').onclick=()=>openDialog(true);
 labels();async function poll(){if(!document.hidden)await load();setTimeout(poll,state?.running?500:2000)}poll();
-
-
-

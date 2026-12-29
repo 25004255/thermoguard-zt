@@ -1,0 +1,3 @@
+# Bounding uncertainty
+
+The interval propagates two endpoints. For the lower endpoint choose the smallest heat input and largest outward loss. Below ambient the loss changes sign, so the conductance choice reverses. Choose the largest heat capacity for positive minimum net flow and the smallest for negative minimum flow. Reverse the choices for the upper endpoint. Monotonicity in the prior state holds for this Euler step because dt ≤ Cmin/Gmax. C adds a two-degree observation allowance. The bound covers the stated one-node family under shared inputs. The hidden two-node system can leave it. See backend/physics.py and the sampled containment tests.

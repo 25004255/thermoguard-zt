@@ -1,0 +1,2 @@
+# AI disclosure draft
+OpenAI Codex read team-supplied project materials, generated substantial portions of the implementation, original SVG interface, tests, experimental tooling, educational guides and submission drafts, and executed local checks. These automated checks do not establish student authorship, comprehension or field performance. Before submission, document student revisions, review each assumption and replace draft language with an accurate account of human work.
