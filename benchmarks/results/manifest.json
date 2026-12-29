@@ -1,0 +1,20 @@
+{
+  "timestamp": "2026-12-28T21:50:34.649650+00:00",
+  "git_head": "2d2bf40eda8c4d08f7fec379f9681387b9796e66",
+  "engine_hash": "fd4d66337140ee90dce100d37a0914b6cdc7a56c5015408b19728a890bd44e3e",
+  "config_hash": "848cd8fcf59b6b500b5cab6923e9145871eb7cf4662803e038e01d5655012a14",
+  "python": "3.12.14",
+  "dependencies": {
+    "numpy": "2.3.5",
+    "pydantic": "2.11.7"
+  },
+  "file_sha256": {
+    "raw_results.csv": "276d69eedbee6ec4203140299996f1af914b2cf7755e83684bb0689d5489494e",
+    "paired_results.csv": "43a8fafb8fcb13a28945fd5feaf981ac10dc07b9b0703eef0bcd74063c1d5dd2",
+    "summary.json": "ef9545d59ad01e9f49fe54a28e4de2c70abba977b4860af76a3880ed3fa5a769",
+    "config.json": "cc2ab52a1ab9ba8d6a90a9c6e872e452f0d493df655f4566edecf5a85db3fbe9",
+    "report.md": "4ed4f4afec280ec1bebf27a59804800d6e9257704fa89bd82885c60e0b185f0e",
+    "figures/false-isolation.svg": "6def3c768a1e092f50a3308a58e01add19970454d5a32cee904304f6322e036b",
+    "figures/exposure.svg": "e9ba766c42e7fea6ca88e733d92f055361e5ac9c0ee71fda0cac7291a281b8eb"
+  }
+}

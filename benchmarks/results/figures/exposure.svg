@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 204" width="620" height="204">
+<rect width="620" height="204" fill="#f5f9fc"/>
+<g font-family="Segoe UI, sans-serif" fill="#172a3b" font-size="16">
+<text x="20" y="32" font-weight="bold">Stress · seconds at or above 57 °C across 100 overheating runs</text>
+<text x="20" y="75">A</text>
+<rect x="48" y="56" width="450.0" height="25" fill="#52647b"/>
+<text x="508.0" y="75">568</text>
+<text x="20" y="121">B</text>
+<rect x="48" y="102" width="81.60211267605634" height="25" fill="#976028"/>
+<text x="139.60211267605632" y="121">103</text>
+<text x="20" y="167">C</text>
+<rect x="48" y="148" width="165.58098591549296" height="25" fill="#00756f"/>
+<text x="223.58098591549296" y="167">209</text>
+</g></svg>
