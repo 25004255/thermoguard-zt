@@ -12,3 +12,6 @@ After 53bda54, 57 pytest cases passed on Python 3.12.14. Windows setup.bat verif
 
 ## Community and Engineering views
 After 0037b68, / defaults to the light community map. /index.html retains the technical console. Implemented on-page alerts, contact instructions, maintenance dialog and guided EV-03 story. Initial Chrome review led to inline incident reasons and a shortcut for mobile. Playwright passed with real FastAPI TestClient responses, both languages, six viewport sizes, scenario, chart, confirmation and research replay. Renamed recovery state to distinguish pending maintenance from resumed charging. Next rerun browser checks, produce guides, audit remote state.
+
+## Windows and browser verification
+After b0c96da, Windows test.bat passed 58 pytest and 6 original unit tests. Ruff passed. One dependency deprecation warning. benchmark.bat regenerated the same scientific results. Chrome passed both the ASGI and live HTTP walkthroughs, including 24 layout checks on port 8014 for the live pass. Updated screenshots, manifest and 33 learning chapters. Remaining work includes public delivery and human review.
