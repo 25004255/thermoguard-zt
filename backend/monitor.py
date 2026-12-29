@@ -46,11 +46,7 @@ class Authenticator:
         stream = (self.run_id, policy, charger)
         if (sample.run_id, sample.policy, sample.charger_id) != stream:
             return None
-        if (
-            sample.tick != tick
-            or sample.time_s != tick
-            or tick <= self.last_tick.get(stream, 0)
-        ):
+        if sample.tick != tick or sample.time_s != tick or tick <= self.last_tick.get(stream, 0):
             return None
         self.last_tick[stream] = tick
         return sample
@@ -82,9 +78,7 @@ class Monitor:
     def observe(
         self, auth: Authenticator, tick: int, packet: AuthenticatedEnvelope | None
     ) -> Snapshot:
-        sample = (
-            auth.accept(packet, self.charger_id, self.policy, tick) if packet else None
-        )
+        sample = auth.accept(packet, self.charger_id, self.policy, tick) if packet else None
         observed = sample.sensor_c if sample else None
         limits = self.limits
         residual = None
@@ -178,9 +172,7 @@ class Controller:
             reason=reason,
             sensor_latched=self.sensor_latched,
             decision_snapshot=s,
-            cut_effective_tick=s.tick + 1
-            if new == "ISOLATED" and previous != "RECOVERY"
-            else None,
+            cut_effective_tick=s.tick + 1 if new == "ISOLATED" and previous != "RECOVERY" else None,
         )
 
     def update(self, s: Snapshot) -> ControlEvent | None:
@@ -196,11 +188,7 @@ class Controller:
                 and max(s.sensor_c, s.predicted_c) < self.limits.cool_c
             )
             self.cool_count = self.cool_count + 1 if cool else 0
-            new = (
-                "RECOVERY"
-                if self.cool_count >= self.limits.cool_samples
-                else "ISOLATED"
-            )
+            new = "RECOVERY" if self.cool_count >= self.limits.cool_samples else "ISOLATED"
         elif s.thermal_alert or s.reason == "TIMEOUT":
             self.decision = s
             new = "ISOLATED"

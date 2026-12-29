@@ -30,15 +30,11 @@ Scenario = Literal[
 ]
 Positive = Annotated[float, Field(gt=0)]
 NonNegative = Annotated[float, Field(ge=0)]
-Identifier = Annotated[
-    str, Field(min_length=1, max_length=100, pattern=r"^[a-zA-Z0-9_-]+$")
-]
+Identifier = Annotated[str, Field(min_length=1, max_length=100, pattern=r"^[a-zA-Z0-9_-]+$")]
 
 
 class Contract(BaseModel):
-    model_config = ConfigDict(
-        strict=True, extra="forbid", allow_inf_nan=False, frozen=True
-    )
+    model_config = ConfigDict(strict=True, extra="forbid", allow_inf_nan=False, frozen=True)
 
 
 class Stream(Contract):

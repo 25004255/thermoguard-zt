@@ -24,11 +24,7 @@ def test_isolation_and_maintenance():
         and c["event"]["cut_effective_tick"] == c["tick"] + 1
     )
     assert all(r["C"]["current_a"] == 0 for r in rows[decision + 1 :])
-    assert (
-        rows[-1]["C"]["ground_truth_c"]
-        < c["ground_truth_c"]
-        < rows[-1]["A"]["ground_truth_c"]
-    )
+    assert rows[-1]["C"]["ground_truth_c"] < c["ground_truth_c"] < rows[-1]["A"]["ground_truth_c"]
     assert rows[-1]["C"]["decision_snapshot"]["tick"] == c["tick"]
     assert rows[-1]["C"]["recovery_ready"] and run.recover("C")
     assert run.events[-1]["reason"] == "MANUAL_VERIFIED"

@@ -16,9 +16,7 @@ def euler(t: float, current: float, ambient: float, dt: float, model: Model) -> 
     return t + dt * power / model.capacity_j_k
 
 
-def analytical(
-    t: float, current: float, ambient: float, elapsed: float, model: Model
-) -> float:
+def analytical(t: float, current: float, ambient: float, elapsed: float, model: Model) -> float:
     equilibrium = ambient + current**2 * model.resistance_ohm / model.conductance_w_k
     return equilibrium + (t - equilibrium) * exp(
         -elapsed * model.conductance_w_k / model.capacity_j_k
@@ -69,9 +67,7 @@ class Plant:
     c1: float = 18.0
     c2: float = 48.0
 
-    def advance(
-        self, current: float, ambient: float, r: float, g: float, dt: float = 1.0
-    ) -> None:
+    def advance(self, current: float, ambient: float, r: float, g: float, dt: float = 1.0) -> None:
         check_step(dt, min(4.0, fastest_tau(self.c1, self.c2, g)))
         if not (isfinite(r) and r > 0):
             raise ValueError("Invalid contact resistance")

@@ -63,8 +63,7 @@ def test_interval_enclosure_under_changing_ambient():
     rng = Random(125)
     corners = list(product([0.09, 0.11], [39.0, 60.0], [0.32, 0.52]))
     interior = [
-        (rng.uniform(0.09, 0.11), rng.uniform(39, 60), rng.uniform(0.32, 0.52))
-        for _ in range(32)
+        (rng.uniform(0.09, 0.11), rng.uniform(39, 60), rng.uniform(0.32, 0.52)) for _ in range(32)
     ]
     for r, c, g in corners + interior:
         m = Model(resistance_ohm=r, capacity_j_k=c, conductance_w_k=g)

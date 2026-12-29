@@ -68,11 +68,7 @@ def test_original_bytes_and_timeout(gateway, monitor):
         controller.update(report)
     assert controller.state == "ISOLATED" and report.reason == "TIMEOUT"
     fresh = monitor.observe(gateway, 9, gateway.sign(sample(9, 32.0)))
-    assert (
-        fresh.status == "RESYNC"
-        and fresh.residual_c is None
-        and monitor.estimate == 32.0
-    )
+    assert fresh.status == "RESYNC" and fresh.residual_c is None and monitor.estimate == 32.0
 
 
 def test_null_sensor(gateway, monitor):
@@ -82,9 +78,7 @@ def test_null_sensor(gateway, monitor):
     assert monitor.observe(gateway, 2, None).status == "INVALID_DATA"
 
 
-@pytest.mark.parametrize(
-    "temp,reason", [(23.0, "SENSOR_SUSPECT"), (37.0, "UNEXPECTED_HEATING")]
-)
+@pytest.mark.parametrize("temp,reason", [(23.0, "SENSOR_SUSPECT"), (37.0, "UNEXPECTED_HEATING")])
 def test_persistence(gateway, monitor, temp, reason):
     c = Controller()
     for t in range(1, 6):
@@ -106,9 +100,7 @@ def test_reversal_boundaries_and_missing(gateway, monitor):
     for t, (temp, streak) in enumerate(
         [(24.0, 0), (36.0, 0), (23.0, 1), (22.0, 2), (37.0, 1), (None, 0), (38.0, 1)], 1
     ):
-        assert (
-            monitor.observe(gateway, t, gateway.sign(sample(t, temp))).streak == streak
-        )
+        assert monitor.observe(gateway, t, gateway.sign(sample(t, temp))).streak == streak
 
 
 def test_direct_threshold(gateway, monitor):

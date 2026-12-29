@@ -31,8 +31,9 @@ def run(client, browser):
     page.set_default_timeout(12000)
     errors = []
     page.on("pageerror", lambda e: errors.append(str(e)))
-    page.route("**/*", bridge)
-    base = "http://127.0.0.1:8000"
+    if not os.getenv("TG_LIVE"):
+        page.route("**/*", bridge)
+    base = os.getenv("TG_LIVE", "http://127.0.0.1:8000")
     page.goto(base)
     page.wait_for_selector("#EV-03")
     assert page.locator("html").get_attribute("lang") == "en"
@@ -59,7 +60,9 @@ def run(client, browser):
     page.click("#demo")
     page.wait_for_selector("#story:not([hidden])")
     page.click("#locale")
-    client.post("/api/speed", json={"speed": 30})
+    page.request.post(base + "/api/speed", data={"speed": 30}) if os.getenv(
+        "TG_LIVE"
+    ) else client.post("/api/speed", json={"speed": 30})
     page.wait_for_selector("#story button")
     page.click("#story button")
     page.wait_for_selector("#repair:not([hidden])")

@@ -38,8 +38,7 @@ class Session:
             seed=seed,
             scenario=scenario,
             simulation_duration=duration,
-            evaluation_id=("stress" if stress else "core")
-            + ("_variable" if vary_capacity else ""),
+            evaluation_id=("stress" if stress else "core") + ("_variable" if vary_capacity else ""),
             thresholds=thresholds,
             model=model,
         )
@@ -67,12 +66,9 @@ class Session:
             c2 *= variation.uniform(0.97, 1.03)
         # Worst-case lower capacities and greatest ventilation bound the full range.
         check_step(1.0, fastest_tau(18 * 0.97, 48 * 0.97, 0.60 * 1.38))
-        self.plants = {
-            p: Plant(self.ambient, self.ambient, self.ambient, c1, c2) for p in "ABC"
-        }
+        self.plants = {p: Plant(self.ambient, self.ambient, self.ambient, c1, c2) for p in "ABC"}
         self.monitors = {
-            p: Monitor(self.run_id, charger_id, p, self.ambient, thresholds, model)
-            for p in "ABC"
+            p: Monitor(self.run_id, charger_id, p, self.ambient, thresholds, model) for p in "ABC"
         }
         self.controllers = {p: Controller(thresholds) for p in "ABC"}
         self.repaired: set[str] = set()
@@ -97,9 +93,7 @@ class Session:
             else self.r0
         )
         dip = fault and scenario == "ventilation_change" and index < ONSET + 60
-        plant.advance(
-            current, self.ambient, r, 0.6 * self.cooling * (0.5 if dip else 1.0)
-        )
+        plant.advance(current, self.ambient, r, 0.6 * self.cooling * (0.5 if dip else 1.0))
         measured = plant.sensor + float(self.noise[index])
         if fault:
             if scenario in ("sensor_stuck", "hidden_overheating"):
@@ -108,9 +102,7 @@ class Session:
                 measured = self.ambient + 9.0
             elif scenario == "missing_sensor":
                 measured = None
-        stream = dict(
-            run_id=self.run_id, policy=p, charger_id=self.charger_id, tick=self.tick
-        )
+        stream = dict(run_id=self.run_id, policy=p, charger_id=self.charger_id, tick=self.tick)
         telemetry = Telemetry(
             **stream,
             time_s=float(self.tick),
@@ -118,9 +110,7 @@ class Session:
             ambient_c=self.ambient,
             sensor_c=measured,
         )
-        sample = self.monitors[p].observe(
-            self.auth, self.tick, self.auth.sign(telemetry)
-        )
+        sample = self.monitors[p].observe(self.auth, self.tick, self.auth.sign(telemetry))
         transition = controller.update(sample)
         event = transition.model_dump() if transition else None
         if event:
@@ -134,9 +124,7 @@ class Session:
             sensor_latched=controller.sensor_latched,
             event=event,
             recovery_ready=controller.state == "RECOVERY",
-            decision_snapshot=controller.decision.model_dump()
-            if controller.decision
-            else None,
+            decision_snapshot=controller.decision.model_dump() if controller.decision else None,
         )
 
     def recover(self, policy: Policy) -> bool:
