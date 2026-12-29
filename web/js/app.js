@@ -250,5 +250,3 @@ async function poll(){
     setTimeout(poll,state?.running?650:2400);
 }
 poll();
-
-

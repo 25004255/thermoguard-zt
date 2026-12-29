@@ -188,4 +188,3 @@ tr:hover td{background:var(--raise)}
  .canvas{min-height:195px}
 }
 @media(max-width:385px){header [data-action=demo] .icon{display:none}.points{grid-template-columns:1fr}}
-
