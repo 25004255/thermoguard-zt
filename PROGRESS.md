@@ -1,5 +1,5 @@
 # ThermoGuard-ZT 4.0
-Branch feature/international-4 from develop. Verified public origin 25004255/thermoguard-zt. Both remote branches started at fb16266. MIT retained.
+Integration branch develop. Implementation branch feature/international-4 from develop. Verified public origin 25004255/thermoguard-zt. Both remote branches started at fb16266. MIT retained.
 
 ## Foundation
 Inspected the 3.3 brief, Evidence Lab and master requirements. Both HTML reports have identical SHA-256. Restored standalone lab sources in experiments/evidence_lab. Windows Python 3.12 environment in progress. Pending lab parity, integration, UI verification, documentation, GitHub authorization and CI. See TASKS.md for next steps.
@@ -20,3 +20,6 @@ After b0c96da, Windows test.bat passed 58 pytest and 6 original unit tests. Ruff
 Feature branch feature/international-4, documentation baseline bcfef98. Added locking around experiment startup, two API regressions, bilingual READMEs and drafts under docs and submission. 60 pytest cases and 6 original lab tests passed, plus Ruff and Chrome over live Uvicorn. See FINAL_AUDIT.md. One dependency deprecation warning. No claim of field validation or human review.
 
 GitHub CLI is unauthenticated. Origin main and develop still resolve to fb1626672c01bb473993c686d156592480dc6284, no remote feature branch, zero workflow runs at inspection. No remote writes. Next authenticate with GitHub CLI, verify viewer permissions and heads, push the feature branch, open a PR into develop and inspect CI. Integrate main only through allowed review. Student team must verify dates and authorship, test usability, record its demo and submit.
+
+## Verified package and local integration
+Commit 463148f was extracted to a clean directory with a space in its name. The extracted sources passed all 60 pytest tests, 6 Evidence Lab tests, Ruff and Chrome with the existing Python environment. Local develop fast-forwarded to the verified implementation. Both feature/international-4 and develop are included in the bundle. This documentation checkpoint follows that implementation. The working branch at delivery is develop. The remote is unchanged pending official GitHub authentication. Do not push local develop directly. Publish the feature branch first and request review against remote develop.
