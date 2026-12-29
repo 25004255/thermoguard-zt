@@ -9,3 +9,6 @@ After 2d2bf40, 6 original unit tests passed and both CSV outputs matched the sup
 
 ## Integrated API and evaluation
 After 53bda54, 57 pytest cases passed on Python 3.12.14. Windows setup.bat verified against installed dependencies. Original reference CSVs retained as regression fixtures. FastAPI, SQLite, Monte Carlo, scientific notes, Windows scripts and CI authored. Branch feature/international-4. GitHub device code expired before login. Next implement Community View as the default page, retain Engineering View and verify browser workflows.
+
+## Community and Engineering views
+After 0037b68, / defaults to the light community map. /index.html retains the technical console. Implemented on-page alerts, contact instructions, maintenance dialog and guided EV-03 story. Initial Chrome review led to inline incident reasons and a shortcut for mobile. Playwright passed with real FastAPI TestClient responses, both languages, six viewport sizes, scenario, chart, confirmation and research replay. Renamed recovery state to distinguish pending maintenance from resumed charging. Next rerun browser checks, produce guides, audit remote state.

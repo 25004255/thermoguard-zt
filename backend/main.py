@@ -56,6 +56,7 @@ class Lab:
             )
             for i, c in enumerate(CHARGERS)
         }
+        self.sessions["EV-04"].demand.fill(0.0)
         self.history = deque(maxlen=900)
         self.events = deque(maxlen=100)
         self.advance()
@@ -331,6 +332,20 @@ def download(name: str):
     }:
         raise HTTPException(404, "UNKNOWN_REPORT")
     return FileResponse(ensure_results() / name)
+
+
+@app.get("/", include_in_schema=False)
+async def community():
+    return FileResponse(ROOT / "web" / "community.html")
+
+
+@app.post("/api/guided")
+async def guided():
+    lab.reset(42, "hidden_overheating", 2, True)
+    for _ in range(300):
+        lab.advance()
+    lab.play()
+    return JSONResponse(lab.state())
 
 
 app.mount("/", StaticFiles(directory=ROOT / "web", html=True), name="web")
