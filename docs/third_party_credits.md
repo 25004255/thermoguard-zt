@@ -1,0 +1,3 @@
+# Credits
+
+ThermoGuard retains the repository MIT license. The team supplied the 3.3 brief and the Evidence Lab. Chart.js 4.4.9 is bundled under [MIT](../web/assets/vendor/LICENSE.md). Inter variable font subsets from @fontsource-variable/inter 5.2.5 are bundled under [OFL](../web/assets/fonts/LICENSE.txt). The campus and scooter SVG artwork was developed for this application. Python dependencies are listed in requirements.txt and requirements-dev.txt. NumPy uses BSD terms. FastAPI, Pydantic, HTTPX, pytest and Ruff use MIT terms. Uvicorn and Starlette use BSD terms. Playwright uses Apache 2.0. See installed distributions for complete notices. OpenAI Codex assisted with design, code, testing and writing.

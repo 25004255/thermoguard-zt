@@ -1,0 +1,3 @@
+# Windows troubleshooting · Khắc phục sự cố
+
+Extract the ZIP before starting. Giải nén trước khi chạy. If Python cannot be found, install Python 3.12 with the Windows launcher or set TG_PYTHON to its full executable path. Nếu không tìm được Python, cài bản 3.12 kèm launcher. Run setup.bat with Internet access once. Nếu cổng 8000 bận, kiểm tra http://127.0.0.1:8000/api/health rồi dừng phiên cũ bằng Ctrl+C. If script execution is restricted, run .venv\\Scripts\\python.exe -m uvicorn backend.main:app from the repository root after environment setup. Do not change system-wide policies. Nếu biểu đồ trống, mở qua máy chủ thay vì nhấp trực tiếp tệp HTML.

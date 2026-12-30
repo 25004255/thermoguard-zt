@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 204" width="620" height="204">
+<rect width="620" height="204" fill="#f5f9fc"/>
+<g font-family="Segoe UI, sans-serif" fill="#172a3b" font-size="16">
+<text x="20" y="32" font-weight="bold">Stress · false isolations among 299 healthy runs</text>
+<text x="20" y="75">A</text>
+<rect x="48" y="56" width="0.0" height="25" fill="#52647b"/>
+<text x="58.0" y="75">0</text>
+<text x="20" y="121">B</text>
+<rect x="48" y="102" width="450.0" height="25" fill="#976028"/>
+<text x="508.0" y="121">22</text>
+<text x="20" y="167">C</text>
+<rect x="48" y="148" width="122.72727272727273" height="25" fill="#00756f"/>
+<text x="180.72727272727275" y="167">6</text>
+</g></svg>

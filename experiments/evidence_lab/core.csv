@@ -1,0 +1,241 @@
+scenario,seed,policy,reference_peak_c,reference_hot_s,hot_s,stop_s,post_fault_stop,latency_s,healthy,false_stop,downtime_pct
+Normal,1000,A / Threshold,43.866,0.0,0.0,,,,1,0,0.0
+Normal,1000,B / Fixed residual,43.866,0.0,0.0,,,,1,0,0.0
+Normal,1000,C / Thermal envelope,43.866,0.0,0.0,,,,1,0,0.0
+Normal,1001,A / Threshold,46.573,0.0,0.0,,,,1,0,0.0
+Normal,1001,B / Fixed residual,46.573,0.0,0.0,,,,1,0,0.0
+Normal,1001,C / Thermal envelope,46.573,0.0,0.0,,,,1,0,0.0
+Normal,1002,A / Threshold,42.505,0.0,0.0,,,,1,0,0.0
+Normal,1002,B / Fixed residual,42.505,0.0,0.0,,,,1,0,0.0
+Normal,1002,C / Thermal envelope,42.505,0.0,0.0,,,,1,0,0.0
+Normal,1003,A / Threshold,42.828,0.0,0.0,,,,1,0,0.0
+Normal,1003,B / Fixed residual,42.828,0.0,0.0,,,,1,0,0.0
+Normal,1003,C / Thermal envelope,42.828,0.0,0.0,,,,1,0,0.0
+Normal,1004,A / Threshold,41.423,0.0,0.0,,,,1,0,0.0
+Normal,1004,B / Fixed residual,41.423,0.0,0.0,,,,1,0,0.0
+Normal,1004,C / Thermal envelope,41.423,0.0,0.0,,,,1,0,0.0
+Normal,1005,A / Threshold,44.336,0.0,0.0,,,,1,0,0.0
+Normal,1005,B / Fixed residual,44.336,0.0,0.0,,,,1,0,0.0
+Normal,1005,C / Thermal envelope,44.336,0.0,0.0,,,,1,0,0.0
+Normal,1006,A / Threshold,43.395,0.0,0.0,,,,1,0,0.0
+Normal,1006,B / Fixed residual,43.395,0.0,0.0,,,,1,0,0.0
+Normal,1006,C / Thermal envelope,43.395,0.0,0.0,,,,1,0,0.0
+Normal,1007,A / Threshold,41.103,0.0,0.0,,,,1,0,0.0
+Normal,1007,B / Fixed residual,41.103,0.0,0.0,,,,1,0,0.0
+Normal,1007,C / Thermal envelope,41.103,0.0,0.0,,,,1,0,0.0
+Normal,1008,A / Threshold,46.385,0.0,0.0,,,,1,0,0.0
+Normal,1008,B / Fixed residual,46.385,0.0,0.0,,,,1,0,0.0
+Normal,1008,C / Thermal envelope,46.385,0.0,0.0,,,,1,0,0.0
+Normal,1009,A / Threshold,42.103,0.0,0.0,,,,1,0,0.0
+Normal,1009,B / Fixed residual,42.103,0.0,0.0,,,,1,0,0.0
+Normal,1009,C / Thermal envelope,42.103,0.0,0.0,,,,1,0,0.0
+Load step,1010,A / Threshold,42.951,0.0,0.0,,,,1,0,0.0
+Load step,1010,B / Fixed residual,42.951,0.0,0.0,,,,1,0,0.0
+Load step,1010,C / Thermal envelope,42.951,0.0,0.0,,,,1,0,0.0
+Load step,1011,A / Threshold,42.555,0.0,0.0,,,,1,0,0.0
+Load step,1011,B / Fixed residual,42.555,0.0,0.0,,,,1,0,0.0
+Load step,1011,C / Thermal envelope,42.555,0.0,0.0,,,,1,0,0.0
+Load step,1012,A / Threshold,46.388,0.0,0.0,,,,1,0,0.0
+Load step,1012,B / Fixed residual,46.388,0.0,0.0,,,,1,0,0.0
+Load step,1012,C / Thermal envelope,46.388,0.0,0.0,,,,1,0,0.0
+Load step,1013,A / Threshold,44.765,0.0,0.0,,,,1,0,0.0
+Load step,1013,B / Fixed residual,44.765,0.0,0.0,,,,1,0,0.0
+Load step,1013,C / Thermal envelope,44.765,0.0,0.0,,,,1,0,0.0
+Load step,1014,A / Threshold,45.203,0.0,0.0,,,,1,0,0.0
+Load step,1014,B / Fixed residual,45.203,0.0,0.0,,,,1,0,0.0
+Load step,1014,C / Thermal envelope,45.203,0.0,0.0,,,,1,0,0.0
+Load step,1015,A / Threshold,41.998,0.0,0.0,,,,1,0,0.0
+Load step,1015,B / Fixed residual,41.998,0.0,0.0,,,,1,0,0.0
+Load step,1015,C / Thermal envelope,41.998,0.0,0.0,,,,1,0,0.0
+Load step,1016,A / Threshold,43.526,0.0,0.0,,,,1,0,0.0
+Load step,1016,B / Fixed residual,43.526,0.0,0.0,,,,1,0,0.0
+Load step,1016,C / Thermal envelope,43.526,0.0,0.0,,,,1,0,0.0
+Load step,1017,A / Threshold,46.894,0.0,0.0,,,,1,0,0.0
+Load step,1017,B / Fixed residual,46.894,0.0,0.0,,,,1,0,0.0
+Load step,1017,C / Thermal envelope,46.894,0.0,0.0,,,,1,0,0.0
+Load step,1018,A / Threshold,45.235,0.0,0.0,,,,1,0,0.0
+Load step,1018,B / Fixed residual,45.235,0.0,0.0,,,,1,0,0.0
+Load step,1018,C / Thermal envelope,45.235,0.0,0.0,,,,1,0,0.0
+Load step,1019,A / Threshold,44.014,0.0,0.0,,,,1,0,0.0
+Load step,1019,B / Fixed residual,44.014,0.0,0.0,,,,1,0,0.0
+Load step,1019,C / Thermal envelope,44.014,0.0,0.0,,,,1,0,0.0
+Ventilation dip,1020,A / Threshold,48.148,0.0,0.0,,,,1,0,0.0
+Ventilation dip,1020,B / Fixed residual,48.148,0.0,0.0,,,,1,0,0.0
+Ventilation dip,1020,C / Thermal envelope,48.148,0.0,0.0,,,,1,0,0.0
+Ventilation dip,1021,A / Threshold,41.973,0.0,0.0,,,,1,0,0.0
+Ventilation dip,1021,B / Fixed residual,41.973,0.0,0.0,,,,1,0,0.0
+Ventilation dip,1021,C / Thermal envelope,41.973,0.0,0.0,,,,1,0,0.0
+Ventilation dip,1022,A / Threshold,44.646,0.0,0.0,,,,1,0,0.0
+Ventilation dip,1022,B / Fixed residual,44.646,0.0,0.0,,,,1,0,0.0
+Ventilation dip,1022,C / Thermal envelope,44.646,0.0,0.0,,,,1,0,0.0
+Ventilation dip,1023,A / Threshold,46.341,0.0,0.0,,,,1,0,0.0
+Ventilation dip,1023,B / Fixed residual,46.341,0.0,0.0,,,,1,0,0.0
+Ventilation dip,1023,C / Thermal envelope,46.341,0.0,0.0,,,,1,0,0.0
+Ventilation dip,1024,A / Threshold,46.535,0.0,0.0,,,,1,0,0.0
+Ventilation dip,1024,B / Fixed residual,46.535,0.0,0.0,,,,1,0,0.0
+Ventilation dip,1024,C / Thermal envelope,46.535,0.0,0.0,,,,1,0,0.0
+Ventilation dip,1025,A / Threshold,48.191,0.0,0.0,,,,1,0,0.0
+Ventilation dip,1025,B / Fixed residual,48.191,0.0,0.0,,,,1,0,0.0
+Ventilation dip,1025,C / Thermal envelope,48.191,0.0,0.0,,,,1,0,0.0
+Ventilation dip,1026,A / Threshold,43.147,0.0,0.0,,,,1,0,0.0
+Ventilation dip,1026,B / Fixed residual,43.147,0.0,0.0,,,,1,0,0.0
+Ventilation dip,1026,C / Thermal envelope,43.147,0.0,0.0,,,,1,0,0.0
+Ventilation dip,1027,A / Threshold,41.291,0.0,0.0,,,,1,0,0.0
+Ventilation dip,1027,B / Fixed residual,41.291,0.0,0.0,,,,1,0,0.0
+Ventilation dip,1027,C / Thermal envelope,41.291,0.0,0.0,,,,1,0,0.0
+Ventilation dip,1028,A / Threshold,46.109,0.0,0.0,,,,1,0,0.0
+Ventilation dip,1028,B / Fixed residual,46.109,0.0,0.0,,,,1,0,0.0
+Ventilation dip,1028,C / Thermal envelope,46.109,0.0,0.0,,,,1,0,0.0
+Ventilation dip,1029,A / Threshold,48.71,0.0,0.0,,,,1,0,0.0
+Ventilation dip,1029,B / Fixed residual,48.71,0.0,0.0,,,,1,0,0.0
+Ventilation dip,1029,C / Thermal envelope,48.71,0.0,0.0,,,,1,0,0.0
+Overheat,1030,A / Threshold,99.48,582.0,6.0,323,1,23,0,,
+Overheat,1030,B / Fixed residual,99.48,582.0,0.0,314,1,14,0,,
+Overheat,1030,C / Thermal envelope,99.48,582.0,0.0,316,1,16,0,,
+Overheat,1031,A / Threshold,105.988,590.0,6.0,314,1,14,0,,
+Overheat,1031,B / Fixed residual,105.988,590.0,2.0,312,1,12,0,,
+Overheat,1031,C / Thermal envelope,105.988,590.0,4.0,313,1,13,0,,
+Overheat,1032,A / Threshold,103.706,589.0,6.0,315,1,15,0,,
+Overheat,1032,B / Fixed residual,103.706,589.0,3.0,313,1,13,0,,
+Overheat,1032,C / Thermal envelope,103.706,589.0,6.0,315,1,15,0,,
+Overheat,1033,A / Threshold,102.696,590.0,7.0,315,1,15,0,,
+Overheat,1033,B / Fixed residual,102.696,590.0,2.0,312,1,12,0,,
+Overheat,1033,C / Thermal envelope,102.696,590.0,5.0,314,1,14,0,,
+Overheat,1034,A / Threshold,121.792,594.0,8.0,311,1,11,0,,
+Overheat,1034,B / Fixed residual,121.792,594.0,8.0,311,1,11,0,,
+Overheat,1034,C / Thermal envelope,121.792,594.0,8.0,311,1,11,0,,
+Overheat,1035,A / Threshold,107.096,588.0,7.0,317,1,17,0,,
+Overheat,1035,B / Fixed residual,107.096,588.0,1.0,313,1,13,0,,
+Overheat,1035,C / Thermal envelope,107.096,588.0,4.0,315,1,15,0,,
+Overheat,1036,A / Threshold,94.018,577.0,5.0,327,1,27,0,,
+Overheat,1036,B / Fixed residual,94.018,577.0,0.0,313,1,13,0,,
+Overheat,1036,C / Thermal envelope,94.018,577.0,0.0,314,1,14,0,,
+Overheat,1037,A / Threshold,100.287,582.0,5.0,322,1,22,0,,
+Overheat,1037,B / Fixed residual,100.287,582.0,0.0,313,1,13,0,,
+Overheat,1037,C / Thermal envelope,100.287,582.0,0.0,315,1,15,0,,
+Overheat,1038,A / Threshold,101.812,582.0,5.0,322,1,22,0,,
+Overheat,1038,B / Fixed residual,101.812,582.0,0.0,313,1,13,0,,
+Overheat,1038,C / Thermal envelope,101.812,582.0,0.0,315,1,15,0,,
+Overheat,1039,A / Threshold,110.104,591.0,6.0,313,1,13,0,,
+Overheat,1039,B / Fixed residual,110.104,591.0,4.0,312,1,12,0,,
+Overheat,1039,C / Thermal envelope,110.104,591.0,6.0,313,1,13,0,,
+Stuck sensor,1040,A / Threshold,47.271,0.0,0.0,,0,,0,,
+Stuck sensor,1040,B / Fixed residual,47.271,0.0,0.0,359,1,59,0,,
+Stuck sensor,1040,C / Thermal envelope,47.271,0.0,0.0,327,1,27,0,,
+Stuck sensor,1041,A / Threshold,45.559,0.0,0.0,,0,,0,,
+Stuck sensor,1041,B / Fixed residual,45.559,0.0,0.0,364,1,64,0,,
+Stuck sensor,1041,C / Thermal envelope,45.559,0.0,0.0,328,1,28,0,,
+Stuck sensor,1042,A / Threshold,44.152,0.0,0.0,,0,,0,,
+Stuck sensor,1042,B / Fixed residual,44.152,0.0,0.0,358,1,58,0,,
+Stuck sensor,1042,C / Thermal envelope,44.152,0.0,0.0,326,1,26,0,,
+Stuck sensor,1043,A / Threshold,43.366,0.0,0.0,,0,,0,,
+Stuck sensor,1043,B / Fixed residual,43.366,0.0,0.0,356,1,56,0,,
+Stuck sensor,1043,C / Thermal envelope,43.366,0.0,0.0,326,1,26,0,,
+Stuck sensor,1044,A / Threshold,45.924,0.0,0.0,,0,,0,,
+Stuck sensor,1044,B / Fixed residual,45.924,0.0,0.0,355,1,55,0,,
+Stuck sensor,1044,C / Thermal envelope,45.924,0.0,0.0,325,1,25,0,,
+Stuck sensor,1045,A / Threshold,45.848,0.0,0.0,,0,,0,,
+Stuck sensor,1045,B / Fixed residual,45.848,0.0,0.0,361,1,61,0,,
+Stuck sensor,1045,C / Thermal envelope,45.848,0.0,0.0,328,1,28,0,,
+Stuck sensor,1046,A / Threshold,42.182,0.0,0.0,,0,,0,,
+Stuck sensor,1046,B / Fixed residual,42.182,0.0,0.0,363,1,63,0,,
+Stuck sensor,1046,C / Thermal envelope,42.182,0.0,0.0,328,1,28,0,,
+Stuck sensor,1047,A / Threshold,45.474,0.0,0.0,,0,,0,,
+Stuck sensor,1047,B / Fixed residual,45.474,0.0,0.0,361,1,61,0,,
+Stuck sensor,1047,C / Thermal envelope,45.474,0.0,0.0,328,1,28,0,,
+Stuck sensor,1048,A / Threshold,43.067,0.0,0.0,,0,,0,,
+Stuck sensor,1048,B / Fixed residual,43.067,0.0,0.0,368,1,68,0,,
+Stuck sensor,1048,C / Thermal envelope,43.067,0.0,0.0,330,1,30,0,,
+Stuck sensor,1049,A / Threshold,43.334,0.0,0.0,,0,,0,,
+Stuck sensor,1049,B / Fixed residual,43.334,0.0,0.0,358,1,58,0,,
+Stuck sensor,1049,C / Thermal envelope,43.334,0.0,0.0,327,1,27,0,,
+Hidden heat,1050,A / Threshold,90.633,558.0,558.0,,0,,0,,
+Hidden heat,1050,B / Fixed residual,90.633,558.0,37.0,371,1,71,0,,
+Hidden heat,1050,C / Thermal envelope,90.633,558.0,0.0,331,1,31,0,,
+Hidden heat,1051,A / Threshold,103.538,564.0,564.0,,0,,0,,
+Hidden heat,1051,B / Fixed residual,103.538,564.0,47.0,369,1,69,0,,
+Hidden heat,1051,C / Thermal envelope,103.538,564.0,0.0,330,1,30,0,,
+Hidden heat,1052,A / Threshold,111.938,569.0,569.0,,0,,0,,
+Hidden heat,1052,B / Fixed residual,111.938,569.0,34.0,355,1,55,0,,
+Hidden heat,1052,C / Thermal envelope,111.938,569.0,0.0,325,1,25,0,,
+Hidden heat,1053,A / Threshold,95.261,564.0,564.0,,0,,0,,
+Hidden heat,1053,B / Fixed residual,95.261,564.0,47.0,370,1,70,0,,
+Hidden heat,1053,C / Thermal envelope,95.261,564.0,0.0,331,1,31,0,,
+Hidden heat,1054,A / Threshold,105.44,563.0,563.0,,0,,0,,
+Hidden heat,1054,B / Fixed residual,105.44,563.0,28.0,358,1,58,0,,
+Hidden heat,1054,C / Thermal envelope,105.44,563.0,0.0,327,1,27,0,,
+Hidden heat,1055,A / Threshold,102.421,568.0,568.0,,0,,0,,
+Hidden heat,1055,B / Fixed residual,102.421,568.0,45.0,364,1,64,0,,
+Hidden heat,1055,C / Thermal envelope,102.421,568.0,0.0,329,1,29,0,,
+Hidden heat,1056,A / Threshold,108.249,572.0,572.0,,0,,0,,
+Hidden heat,1056,B / Fixed residual,108.249,572.0,49.0,361,1,61,0,,
+Hidden heat,1056,C / Thermal envelope,108.249,572.0,0.0,327,1,27,0,,
+Hidden heat,1057,A / Threshold,99.157,558.0,558.0,,0,,0,,
+Hidden heat,1057,B / Fixed residual,99.157,558.0,36.0,369,1,69,0,,
+Hidden heat,1057,C / Thermal envelope,99.157,558.0,0.0,330,1,30,0,,
+Hidden heat,1058,A / Threshold,106.765,564.0,564.0,,0,,0,,
+Hidden heat,1058,B / Fixed residual,106.765,564.0,28.0,357,1,57,0,,
+Hidden heat,1058,C / Thermal envelope,106.765,564.0,0.0,326,1,26,0,,
+Hidden heat,1059,A / Threshold,100.67,562.0,562.0,,0,,0,,
+Hidden heat,1059,B / Fixed residual,100.67,562.0,38.0,366,1,66,0,,
+Hidden heat,1059,C / Thermal envelope,100.67,562.0,0.0,329,1,29,0,,
+Missing sensor,1060,A / Threshold,45.37,0.0,0.0,308,1,8,0,,
+Missing sensor,1060,B / Fixed residual,45.37,0.0,0.0,308,1,8,0,,
+Missing sensor,1060,C / Thermal envelope,45.37,0.0,0.0,308,1,8,0,,
+Missing sensor,1061,A / Threshold,45.005,0.0,0.0,308,1,8,0,,
+Missing sensor,1061,B / Fixed residual,45.005,0.0,0.0,308,1,8,0,,
+Missing sensor,1061,C / Thermal envelope,45.005,0.0,0.0,308,1,8,0,,
+Missing sensor,1062,A / Threshold,43.608,0.0,0.0,308,1,8,0,,
+Missing sensor,1062,B / Fixed residual,43.608,0.0,0.0,308,1,8,0,,
+Missing sensor,1062,C / Thermal envelope,43.608,0.0,0.0,308,1,8,0,,
+Missing sensor,1063,A / Threshold,50.672,0.0,0.0,308,1,8,0,,
+Missing sensor,1063,B / Fixed residual,50.672,0.0,0.0,308,1,8,0,,
+Missing sensor,1063,C / Thermal envelope,50.672,0.0,0.0,308,1,8,0,,
+Missing sensor,1064,A / Threshold,42.345,0.0,0.0,308,1,8,0,,
+Missing sensor,1064,B / Fixed residual,42.345,0.0,0.0,308,1,8,0,,
+Missing sensor,1064,C / Thermal envelope,42.345,0.0,0.0,308,1,8,0,,
+Missing sensor,1065,A / Threshold,46.795,0.0,0.0,308,1,8,0,,
+Missing sensor,1065,B / Fixed residual,46.795,0.0,0.0,308,1,8,0,,
+Missing sensor,1065,C / Thermal envelope,46.795,0.0,0.0,308,1,8,0,,
+Missing sensor,1066,A / Threshold,45.46,0.0,0.0,308,1,8,0,,
+Missing sensor,1066,B / Fixed residual,45.46,0.0,0.0,308,1,8,0,,
+Missing sensor,1066,C / Thermal envelope,45.46,0.0,0.0,308,1,8,0,,
+Missing sensor,1067,A / Threshold,50.224,0.0,0.0,308,1,8,0,,
+Missing sensor,1067,B / Fixed residual,50.224,0.0,0.0,308,1,8,0,,
+Missing sensor,1067,C / Thermal envelope,50.224,0.0,0.0,308,1,8,0,,
+Missing sensor,1068,A / Threshold,48.233,0.0,0.0,308,1,8,0,,
+Missing sensor,1068,B / Fixed residual,48.233,0.0,0.0,308,1,8,0,,
+Missing sensor,1068,C / Thermal envelope,48.233,0.0,0.0,308,1,8,0,,
+Missing sensor,1069,A / Threshold,48.541,0.0,0.0,308,1,8,0,,
+Missing sensor,1069,B / Fixed residual,48.541,0.0,0.0,308,1,8,0,,
+Missing sensor,1069,C / Thermal envelope,48.541,0.0,0.0,308,1,8,0,,
+Blind spot,1070,A / Threshold,73.908,521.0,521.0,,0,,0,,
+Blind spot,1070,B / Fixed residual,73.908,521.0,521.0,,0,,0,,
+Blind spot,1070,C / Thermal envelope,73.908,521.0,521.0,,0,,0,,
+Blind spot,1071,A / Threshold,72.745,519.0,519.0,,0,,0,,
+Blind spot,1071,B / Fixed residual,72.745,519.0,519.0,,0,,0,,
+Blind spot,1071,C / Thermal envelope,72.745,519.0,519.0,,0,,0,,
+Blind spot,1072,A / Threshold,69.415,521.0,521.0,,0,,0,,
+Blind spot,1072,B / Fixed residual,69.415,521.0,521.0,,0,,0,,
+Blind spot,1072,C / Thermal envelope,69.415,521.0,521.0,,0,,0,,
+Blind spot,1073,A / Threshold,70.234,517.0,517.0,,0,,0,,
+Blind spot,1073,B / Fixed residual,70.234,517.0,517.0,,0,,0,,
+Blind spot,1073,C / Thermal envelope,70.234,517.0,517.0,,0,,0,,
+Blind spot,1074,A / Threshold,71.67,540.0,540.0,,0,,0,,
+Blind spot,1074,B / Fixed residual,71.67,540.0,540.0,,0,,0,,
+Blind spot,1074,C / Thermal envelope,71.67,540.0,540.0,,0,,0,,
+Blind spot,1075,A / Threshold,76.97,544.0,544.0,,0,,0,,
+Blind spot,1075,B / Fixed residual,76.97,544.0,544.0,,0,,0,,
+Blind spot,1075,C / Thermal envelope,76.97,544.0,544.0,,0,,0,,
+Blind spot,1076,A / Threshold,68.808,513.0,513.0,,0,,0,,
+Blind spot,1076,B / Fixed residual,68.808,513.0,513.0,,0,,0,,
+Blind spot,1076,C / Thermal envelope,68.808,513.0,513.0,,0,,0,,
+Blind spot,1077,A / Threshold,76.84,544.0,544.0,,0,,0,,
+Blind spot,1077,B / Fixed residual,76.84,544.0,544.0,,0,,0,,
+Blind spot,1077,C / Thermal envelope,76.84,544.0,544.0,,0,,0,,
+Blind spot,1078,A / Threshold,77.751,544.0,544.0,,0,,0,,
+Blind spot,1078,B / Fixed residual,77.751,544.0,544.0,,0,,0,,
+Blind spot,1078,C / Thermal envelope,77.751,544.0,544.0,,0,,0,,
+Blind spot,1079,A / Threshold,71.459,540.0,540.0,,0,,0,,
+Blind spot,1079,B / Fixed residual,71.459,540.0,540.0,,0,,0,,
+Blind spot,1079,C / Thermal envelope,71.459,540.0,540.0,,0,,0,,

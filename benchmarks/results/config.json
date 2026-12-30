@@ -1,0 +1,120 @@
+{
+  "version": "4.0.0",
+  "duration_s": 900,
+  "dt_s": 1,
+  "onset_s": 300,
+  "hot_c": 57,
+  "residual_c": 6,
+  "margin_c": 2,
+  "persistence": 5,
+  "timeout_s": 8,
+  "nominal_r_ohm": 0.1,
+  "nominal_g_w_k": 0.4,
+  "nominal_c_j_k": 48,
+  "band_r_ohm": [
+    0.09,
+    0.11
+  ],
+  "band_g_w_k": [
+    0.32,
+    0.52
+  ],
+  "band_c_j_k": [
+    39,
+    60
+  ],
+  "plant_c1_j_k": 18,
+  "plant_c2_j_k": 48,
+  "g12_w_k": 1.2,
+  "g2a_w_k": 0.6,
+  "fault_r_ohm": 0.48,
+  "delay_s": 4,
+  "ambient_c": [
+    26,
+    32
+  ],
+  "load_a": [
+    7.4,
+    8.4
+  ],
+  "demand_scale": 1,
+  "core": {
+    "noise_c": 0.18,
+    "resistance_span": 0.007,
+    "ventilation_span": 0.14
+  },
+  "stress": {
+    "noise_c": 0.42,
+    "resistance_span": 0.017,
+    "ventilation_span": 0.38
+  },
+  "scenarios": [
+    "normal",
+    "load_change",
+    "ventilation_change",
+    "overheating",
+    "sensor_stuck",
+    "hidden_overheating",
+    "missing_sensor",
+    "blind_spot"
+  ],
+  "seeds": {
+    "core": [
+      1000,
+      1079
+    ],
+    "stress": [
+      2000,
+      2799
+    ]
+  },
+  "development": [
+    4000,
+    4319
+  ],
+  "reserved_unseen": [
+    9000,
+    9799
+  ],
+  "sweeps": {
+    "residual_c": [
+      2,
+      4,
+      8,
+      10
+    ],
+    "margin_c": [
+      1,
+      4,
+      6
+    ],
+    "persistence": [
+      2,
+      10
+    ],
+    "noise_c": [
+      0.18,
+      0.84
+    ],
+    "resistance_span": [
+      0.007,
+      0.025
+    ],
+    "ventilation_span": [
+      0.14,
+      0.5
+    ],
+    "demand_scale": [
+      0.85,
+      1.15
+    ],
+    "delay_s": [
+      1,
+      10
+    ]
+  },
+  "bootstrap": {
+    "seed": 18129,
+    "replicates": 2000
+  }
+}
