@@ -221,3 +221,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+*.sqlite*
+*.db
+*.pem
+*.key
+node_modules/
+experiments/evidence_lab/*.csv
+experiments/evidence_lab/report.html

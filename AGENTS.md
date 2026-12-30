@@ -1,0 +1,2 @@
+# Maintaining ThermoGuard
+From the repository root use Python 3.12, setup.bat, test.bat and benchmark.bat. Keep web assets local. Keep detector inputs separate from simulation truth and scenario metadata. Never connect to physical equipment. Preserve the Evidence Lab reference. Record configuration and seeds before evaluating changes. Update PROGRESS.md with actual results. Branch from develop, run tests before integration and respect protected branches. Keep local databases, credentials, environments and browser binaries out of Git.
